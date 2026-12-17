@@ -37,17 +37,17 @@ Web (the site in the phone's browser)
   all lower case, a longer password, scroll, go back, another button) until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
   main screen), open that screen again and look. Many apps read settings only when a screen opens.
-- Budget: about 30 actions, then write the report. Use it: stop earlier only if the app
+- Budget: about 20 actions (keep runs fast and low-cost), then write the report. Stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
-## What to check (adapt to your app)
-1. First launch and onboarding until the main screen.
-2. The persona's goal (personas.json, `goal`).
-3. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
-   large text sizes, dark mode contrast.
-4. Error and empty states: no network answer, empty lists, wrong input.
-5. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
+## What to check (YourRefri — Vietnamese offline-first family kitchen app)
+1. First launch: YourRefri has NO account/login wall. Verify Home loads immediately without asking to sign in.
+2. The persona's goal (personas.json, `goal`): Fridge (Tủ lạnh), Recipes (Món ăn), Recipe Detail, Hands-free / Manual cooking, Weekly Plan (Thực đơn), Random Spin (Quay món), and Settings (Cài đặt).
+3. Layout on THIS device: cut-off Vietnamese text/chips, floating buttons (`Thực đơn`, `Quay món`) overlapping cards, bottom bar crowding Recipe Detail, large text sizes (130%/200%), Dark Mode contrast.
+4. Error & empty states: empty fridge Random Spin dead-ends, denied notification permission, flaky/offline network (core features MUST work offline).
+5. Copy & Tone: expiry dates must say "ước tính" (estimated); flag any guilt-inducing words ("bạn quên", "lãng phí", "bỏ lỡ", "hết hạn").
+6. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
    name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.
 

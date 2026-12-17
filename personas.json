@@ -1,5 +1,32 @@
 [
   {
+    "id": "mai",
+    "platform": "android",
+    "profile": "Chi Mai, 38, busy Vietnamese mom cooking dinner on a small phone with 130% text size.",
+    "goal": "Add 3 ingredients to the fridge (Tu lanh), open a suggested recipe, check ingredient quantities, try Hands-free cooking (Ranh tay) and Weekly Plan (Thuc don), and note any overlapping buttons or cut-off labels.",
+    "locale": "vi-VN",
+    "geo": [21.0285, 105.8542],
+    "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "hanh",
+    "platform": "android",
+    "profile": "Co Hanh, 64, grandmother with low vision using Android 200% largest font size.",
+    "goal": "Visit Home (Trang chu), Fridge (Tu lanh), Recipes (Mon an), Recipe Detail, and Settings (Cai dat); report any clipped Vietnamese text, overlapping floating buttons, or small touch targets.",
+    "locale": "vi-VN",
+    "geo": [10.8231, 106.6297],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "nam",
+    "platform": "android",
+    "profile": "Anh Nam, 32, uses Dark Mode, denies notification permissions, tests flaky/offline network and edge cases.",
+    "goal": "Deny all permission prompts, try Random Spin (Quay mon) with an empty fridge, check offline resilience across all 4 tabs, check Dark Mode contrast, and inspect Settings > Backup/Data.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {"name": "Pixel 7, Android 14, Dark Mode, flaky network", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
